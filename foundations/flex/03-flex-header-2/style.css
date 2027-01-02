@@ -12,6 +12,8 @@ body {
   background: white;
   border-bottom: 1px solid #ddd;
   box-shadow: 0 0 8px rgba(0,0,0,.1);
+  display: flex;
+  justify-content: space-between;
 }
 
 .profile-image {
@@ -22,12 +24,7 @@ body {
   height: 48px;
 }
 
-.logo {
-  color: rebeccapurple;
-  font-size: 32px;
-  font-weight: 900;
-  font-style: italic;
-}
+
 
 button {
   border: none;
@@ -42,7 +39,29 @@ a {
   text-decoration: none;
   color: rebeccapurple;
 }
+/* RIGHT */
+.right-container {
+  display: flex;
+  align-items: center;
+}
+
+/* LEFT */
+.left-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.logo {
+  color: rebeccapurple;
+  font-size: 32px;
+  font-weight: 900;
+  font-style: italic;
+}
 
 ul {
+  display: flex;
+  align-items: center;
   list-style-type: none;
 }
+
